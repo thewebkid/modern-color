@@ -50,6 +50,6 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "eslint": "^8.52.0"
+    "eslint": "^10.16.0"
   }
 }
